@@ -2,7 +2,8 @@
  * Creación de la clase Account para el ejercicio 7 del capítulo 9 (Exercise9_7 tiene el main)
  *
  * Descripción: El programa crea una clase que representa una cuenta bancaria.
- * Atributos: el ID que identifica al usuario, el saldo, la tasa de interés y fecha de creación de la cuenta
+ * Atributos: el ID que identifica al usuario, el saldo, la tasa de interés y 
+ * fecha de creación de la cuenta.
  * También tiene un constructor por defecto y otro que recibe el ID y el saldo.
  *
  */ 
